@@ -152,7 +152,7 @@ f(n) < c * g(n)
 ```bash
 f(n) > c * g(n)
 ```
-# [:arrow_left:](../wiki) COMPLEXITY
+# COMPLEXITY
 
 Complexity tells us how much complex of an Algorithm.
 
