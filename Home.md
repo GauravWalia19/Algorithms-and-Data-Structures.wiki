@@ -27,6 +27,3 @@
     * [RECURSIVE](define)
 * [Relation of Order and Type of Complexity](complexity)
   * [GRAPH](complexity)
-* [Order of Complexity](complexity)
-  * [Sorting](complexity)
-  * [Data Structures](complexity)
