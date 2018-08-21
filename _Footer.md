@@ -1,2 +1,2 @@
-:copyright: Gaurav Walia
+# :copyright: Gaurav Walia
 :octocat: HAPPY CODING :octocat: 
