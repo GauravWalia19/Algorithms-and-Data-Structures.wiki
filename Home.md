@@ -27,3 +27,5 @@
     * [RECURSIVE](wiki)
 * [Relation of Order and Type of Complexity](wiki)
   * [GRAPH](wiki)
+* [STABLE SORT](wiki)
+* [UNSTABLE SORT](wiki)
