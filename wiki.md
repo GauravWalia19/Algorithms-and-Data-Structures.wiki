@@ -210,6 +210,8 @@ For space complexity of recursive solution we will find how much stack is used. 
 
 [[https://github.com/GauravWalia19/Algorithms-and-Data-Structures/blob/master/docs/images/computational_complexity.png|alt=graph]]
 
+[[https://github.com/GauravWalia19/Algorithms-and-Data-Structures/blob/master/docs/images/complexity.png|alt=graph]]
+
 ## :rocket: STABLE SORT
 
 It is a type of sort in which the order of same identical elments remain same after sorting. For example
