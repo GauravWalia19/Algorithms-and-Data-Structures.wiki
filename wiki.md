@@ -1,4 +1,4 @@
-# [:arrow_left:](../wiki) DEFINATIONS
+# [:arrow_left: Home](../wiki)
 
 ## :octocat: Algorithms
 
