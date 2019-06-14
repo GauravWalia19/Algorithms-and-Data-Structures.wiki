@@ -12,10 +12,6 @@ If we are using loops to code our Algorithm than it is Iterative Algorithm.
 
 If we are using Recursion to code our Algorithm than it is Recursive Algorithm.
 
-### :rocket: Constant
-
-If we the ALgorithm is neither Iterative nor Recursive i.e it is taking constant time to run than it is called Constant ALgorithm.
-
 ## :octocat: Data Structures
 
 Data Structures are the Structures formed by Data Types which makes our code efficient and we can use data in a systematic way. For example Stacks,Queues,Lists,arrays,etc.There are two types of Data Structures:
