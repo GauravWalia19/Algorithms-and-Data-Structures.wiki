@@ -101,7 +101,7 @@ g(n) = n^4  (Maximum rate of growth of f(n))
 
 * GRAPH
 
-[[https://github.com/GauravWalia19/Algorithms-and-Data-Structures/blob/master/docs/images/big-o.png|alt=BIG O NOTATION]]
+[[https://github.com/GauravWalia19/Algorithms-and-Data-Structures/blob/master/docs/images/big-omega.png|alt=Big Omega Notation]]
 
 #### 2. Big Omega Notation (Ω)
 
@@ -117,7 +117,7 @@ If f(n) >= c * g(n)
 
 * GRAPH
 
-[[https://github.com/GauravWalia19/Algorithms-and-Data-Structures/blob/master/docs/images/big-omega.png|alt=Big Omega Notation]]
+[[https://github.com/GauravWalia19/Algorithms-and-Data-Structures/blob/master/docs/images/big-o.png|alt=BIG O NOTATION]]
 
 #### 3. Theta Notation (θ)
 
