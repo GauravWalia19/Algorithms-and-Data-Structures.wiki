@@ -12,25 +12,6 @@ If we are using loops to code our Algorithm than it is Iterative Algorithm.
 
 If we are using Recursion to code our Algorithm than it is Recursive Algorithm.
 
-## :octocat: Data Structures
-
-Data Structures are the Structures formed by Data Types which makes our code efficient and we can use data in a systematic way. For example Stacks,Queues,Lists,arrays,etc.There are two types of Data Structures:
-
-### :rocket: Linear Data Structures
-
-Data Structures in which data is organised linear and in sequential order. For example
-
-* Arrays,
-* Lists,
-* Queues,etc.
-
-### :rocket: Non Linear Data Structures
-
-Data Structures in which data is organised in non linear and in non-sequential order. For example
-
-* Trees,
-* Graphs,etc.
-
 ## :octocat: RATE OF GROWTH
 
 The rate of growth is the growth at which our algorithm is increasing i.e **order of complexity increases and run time increases as our function input increases**.
@@ -63,6 +44,8 @@ The rate of growth is the growth at which our algorithm is increasing i.e **orde
 * (************) - Highest Rate of Growth
 * (\*) - Smallest Rate of Growth
   * Source-Wikipedia and others
+
+[[https://github.com/GauravWalia19/Algorithms-and-Data-Structures/blob/master/docs/images/complexity.png|alt=graph]]
 
 ## :octocat: WORST CASE
 
@@ -206,7 +189,24 @@ For space complexity of recursive solution we will find how much stack is used. 
 
 [[https://github.com/GauravWalia19/Algorithms-and-Data-Structures/blob/master/docs/images/computational_complexity.png|alt=graph]]
 
-[[https://github.com/GauravWalia19/Algorithms-and-Data-Structures/blob/master/docs/images/complexity.png|alt=graph]]
+## :octocat: Data Structures
+
+Data Structures are the Structures formed by Data Types which makes our code efficient and we can use data in a systematic way. For example Stacks,Queues,Lists,arrays,etc.There are two types of Data Structures:
+
+### :rocket: Linear Data Structures
+
+Data Structures in which data is organised linear and in sequential order. For example
+
+* Arrays,
+* Lists,
+* Queues,etc.
+
+### :rocket: Non Linear Data Structures
+
+Data Structures in which data is organised in non linear and in non-sequential order. For example
+
+* Trees,
+* Graphs,etc.
 
 ## :rocket: STABLE SORT
 
