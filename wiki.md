@@ -1,8 +1,10 @@
 ##### [:arrow_left: Home](../wiki)
 
-## :octocat: Algorithms
+# :octocat: Algorithms
 
 Algorithms are the series of steps which have no ambiguity that we follow to solve some problem. There are three types of Algorithms i.e
+
+## Implementation
 
 ### :rocket: Iterative
 
@@ -12,7 +14,21 @@ If we are using loops to code our Algorithm than it is Iterative Algorithm.
 
 If we are using Recursion to code our Algorithm than it is Recursive Algorithm.
 
-## :octocat: RATE OF GROWTH
+## Approaches / Design
+
+### Greedy Algorithms
+
+### Dynamic Programming
+
+### Divide and Conquer
+
+### Backtracking Algorithm
+
+### Branch & Bound
+
+## Analysis
+
+### :octocat: RATE OF GROWTH
 
 The rate of growth is the growth at which our algorithm is increasing i.e **order of complexity increases and run time increases as our function input increases**.
 
@@ -47,23 +63,23 @@ The rate of growth is the growth at which our algorithm is increasing i.e **orde
 
 [[https://github.com/GauravWalia19/Algorithms-and-Data-Structures/blob/master/docs/images/complexity.png|alt=graph]]
 
-## :octocat: WORST CASE
+### :octocat: WORST CASE
 
 The algorithm take max time for which input i.e it will complete and run slowly. The maximum time in which an Algorithm is solved.It is denoted using Big O Notation.
 
-## :octocat: BEST CASE
+### :octocat: BEST CASE
 
 The algorithm take less time for which input i.e it will complete and run faster. The minimum time in which an Algorithm is solved. It is denoted using Big Omega Notation.
 
-## :octocat: AVERAGE CASE
+### :octocat: AVERAGE CASE
 
 The time calculated by average of best case and worst case and we can predict run time for an Algorithm.
 
-## :octocat: ASYMPTOTIC NOTATIONS
+### :octocat: ASYMPTOTIC NOTATIONS
 
 There are total five types of Notations
 
-### 1. Big O Notation (O)
+#### 1. Big O Notation (O)
 
 * Big O Notation will gives the upper bound for an Algorithm.
 * It is represented by **O()**.
@@ -87,7 +103,7 @@ g(n) = n^4  (Maximum rate of growth of f(n))
 
 [[https://github.com/GauravWalia19/Algorithms-and-Data-Structures/blob/master/docs/images/big-o.png|alt=BIG O NOTATION]]
 
-### 2. Big Omega Notation (Ω)
+#### 2. Big Omega Notation (Ω)
 
 * Big Omega Notation will gives the lower bound of the Algorithm.
 * It is represented by **Ω()**
@@ -103,7 +119,7 @@ If f(n) >= c * g(n)
 
 [[https://github.com/GauravWalia19/Algorithms-and-Data-Structures/blob/master/docs/images/big-omega.png|alt=Big Omega Notation]]
 
-### 3. Theta Notation (θ)
+#### 3. Theta Notation (θ)
 
 * Big Theta Notation will gives the unique bound of the Algorithm i.e when upper bound and lower bound an Algorithm is same.
 * It is represented by **θ()**
@@ -120,34 +136,34 @@ If f(n) = c * g(n)
 
 [[https://github.com/GauravWalia19/Algorithms-and-Data-Structures/blob/master/docs/images/theta.png|alt=Theta Notation]]
 
-### 4. Little O Notation (o)
+#### 4. Little O Notation (o)
 
 ```bash
 f(n) < c * g(n)
 ```
 
-### 5. Little Omega Notation (ω)
+#### 5. Little Omega Notation (ω)
 
 ```bash
 f(n) > c * g(n)
 ```
-# COMPLEXITY
+### COMPLEXITY
 
 Complexity tells us how much complex of an Algorithm.
 
-## :octocat: TYPES OF COMPLEXITY
+#### :octocat: TYPES OF COMPLEXITY
 
 There are two types of Complexities:
 
-### 1. TIME COMPLEXITY
+##### 1. TIME COMPLEXITY
 
 Time Complexity tell about **how much time an algorithm will take to solve the problem**.
 
-#### :rocket:ITERATIVE
+###### :rocket:ITERATIVE
 
 For iterative solution the complexity is finded out by analysing the statements of the code.
 
-#### :rocket:RECURSIVE
+###### :rocket:RECURSIVE
 
 For recursive solution the complexity can be finded out using these six methods i.e
 
@@ -158,19 +174,19 @@ For recursive solution the complexity can be finded out using these six methods 
 5. Method of Guessing and Confirming
 6. Amortised Analysis
 
-### 2. SPACE COMPLEXITY
+##### 2. SPACE COMPLEXITY
 
 Space Complexity tells about **how much memory an algorithm will take to solve the problem**.
 
-#### :rocket: ITERATIVE
+###### :rocket: ITERATIVE
 
 For space complexity of iterative solution we will find the number of variables declared and used. If it remain constant than complexity is O(1) and if it increases or decreases than complexity is O(n).
 
-#### :rocket: RECURSIVE
+###### :rocket: RECURSIVE
 
 For space complexity of recursive solution we will find how much stack is used. For example four statements are gone in stack due to recursion so the space complexity can be finded out by checking the steps of stack i.e 4 in this case.
 
-## :octocat: RELATION OF ORDER AND TYPE OF COMPLEXITY
+### :octocat: RELATION OF ORDER AND TYPE OF COMPLEXITY
 
  SNo. | Order of complexity | Type of complexity | Best(*******) / Worst(*)
  ---- | ------------------- | ------------------ | ----------------------
@@ -182,7 +198,7 @@ For space complexity of recursive solution we will find how much stack is used. 
  6 | O(n^3) | Cubic | **
  7 | O(2^n) | Exponential | *
 
-### :rocket: GRAPH
+#### :rocket: GRAPH
 
 * n - Number of Inputs
 * N - Number of Steps
